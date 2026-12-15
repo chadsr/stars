@@ -107,6 +107,7 @@
 
 ## C 
 
+- [CamouBrowser/camouwolf](https://github.com/CamouBrowser/camouwolf) - Stealth browser for chrome
 - [containers/bubblewrap](https://github.com/containers/bubblewrap) - Low-level unprivileged sandboxing tool used by Flatpak and similar projects
 - [valkey-io/valkey](https://github.com/valkey-io/valkey) - A flexible distributed key-value database that is optimized for caching and other realtime workloads.
 - [zmkfirmware/zmk](https://github.com/zmkfirmware/zmk) - ZMK Firmware Repository
@@ -484,6 +485,8 @@
 
 ## Go 
 
+- [vale-cli/vale](https://github.com/vale-cli/vale) - :pencil: A markup-aware linter for prose built with speed and extensibility in mind.
+- [goreleaser/nfpm](https://github.com/goreleaser/nfpm) - nFPM is Not FPM - a simple deb, rpm, apk, ipk, and arch linux packager written in Go
 - [Quad4-Software/Reticulum-Go](https://github.com/Quad4-Software/Reticulum-Go) - A Go implementation of the Reticulum Network Stack.
 - [noissefnoc/bashcoat](https://github.com/noissefnoc/bashcoat) - Fast, zero-dependency C0 code coverage tool for Bash 5.0+ scripts with AST-based line detection and LCOV output.
 - [mandiant/GoReSym](https://github.com/mandiant/GoReSym) - Go symbol recovery tool
@@ -2221,7 +2224,7 @@
 
 ## Shell 
 
-- [chadsr/oshbx](https://github.com/chadsr/oshbx) - CLI wrapper / helper for OpenShell, with full isolation and plugin support
+- [chadsr/oshbx](https://github.com/chadsr/oshbx) - A CLI helper for OpenShell, with full isolation and plugin support
 - [bats-core/bats-core](https://github.com/bats-core/bats-core) - Bash Automated Testing System
 - [kordianbruck/arch-aur-android-studio](https://github.com/kordianbruck/arch-aur-android-studio) - Android Studio packaging for Arch Linux
 - [KSXGitHub/github-actions-deploy-aur](https://github.com/KSXGitHub/github-actions-deploy-aur) - GitHub Actions to publish AUR package
