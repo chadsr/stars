@@ -108,6 +108,7 @@
 
 ## C 
 
+- [anomalyco/blood](https://github.com/anomalyco/blood) - A stupidly fast language for building anything.
 - [containers/bubblewrap](https://github.com/containers/bubblewrap) - Low-level unprivileged sandboxing tool used by Flatpak and similar projects
 - [valkey-io/valkey](https://github.com/valkey-io/valkey) - A flexible distributed key-value database that is optimized for caching and other realtime workloads.
 - [zmkfirmware/zmk](https://github.com/zmkfirmware/zmk) - ZMK Firmware Repository
@@ -2240,7 +2241,7 @@
 
 ## Shell 
 
-- [chadsr/oshbx](https://github.com/chadsr/oshbx) - An opinionated CLI wrapper for agents in OpenShell, with plugins and automatic git sync
+- [chadsr/oshbx](https://github.com/chadsr/oshbx) - A CLI wrapper for agents in OpenShell, with plugins and automatic git sync.
 - [bats-core/bats-core](https://github.com/bats-core/bats-core) - Bash Automated Testing System
 - [kordianbruck/arch-aur-android-studio](https://github.com/kordianbruck/arch-aur-android-studio) - Android Studio packaging for Arch Linux
 - [KSXGitHub/github-actions-deploy-aur](https://github.com/KSXGitHub/github-actions-deploy-aur) - GitHub Actions to publish AUR package
