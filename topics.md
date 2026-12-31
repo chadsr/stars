@@ -3766,6 +3766,8 @@
 
 ## others 
 
+- [vale-cli/STE](https://github.com/vale-cli/STE) - 
+- [meta/zstd](https://github.com/meta/zstd) - Zstandard - Fast real-time compression algorithm
 - [opencloud-eu/opencloud](https://github.com/opencloud-eu/opencloud) - 🌤️ OpenCloud is the open source platform for file management, sharing and collaboration. Simple and sovereign.
 - [ai-openshell/sandbox-kernels](https://github.com/ai-openshell/sandbox-kernels) - Shared OpenShell guest kernel for desktop and Kubernetes microVMs
 - [herdrdev/herdr-core](https://github.com/herdrdev/herdr-core) - herdr-core: terminals for coding agents
